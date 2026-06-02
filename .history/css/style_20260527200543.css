@@ -1,0 +1,96 @@
+html {
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    /* Изображение будет адаптироваться под экран, убирает полосу прокрутки на разных размерах экрана */
+}
+
+* {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    padding: 0px;
+    margin: 0px;
+}
+
+/* Убираем стандартные отступы у элиментов везде*/
+
+body {
+    margin: 0 auto;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 400;
+}
+
+.container {
+    max-width: 1500px;
+    margin: 0px auto
+}
+
+/* Стили для шапки */
+.header {}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__logo {
+    display: flex;
+}
+
+.header__logo-link {}
+
+.header__brand {}
+
+.header__title {}
+
+.header__subtitle {}
+
+.header__nav {}
+
+.header__menu {    display: flex;
+    gap
+The gap CSS property is a shorthand property for row-gap and column-gap specifying the gutters between grid rows and columns.
+
+Поддерживается в основных браузерах (Baseline с апрель 2020 г.).
+Подробнее
+
+Не показывать
+: 15px;}
+
+.header__icons {}
+
+.header_icone_box {}
+
+.icon {}
+
+.icon--phone {}
+
+.fa-brands {}
+
+.fa-telegram {}
+
+.icon--mail {}
+
+.fa-vk {}
+
+.header__actions {}
+
+.btn {}

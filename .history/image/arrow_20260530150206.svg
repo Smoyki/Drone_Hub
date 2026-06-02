@@ -1,0 +1,15 @@
+<svg width="120" height="8" viewBox="0 0 120 8" xmlns="http://www.w3.org/2000/svg">
+    <path
+        d="M0 4H115"
+        stroke="#D7D7D7"
+        stroke-width="2"
+        stroke-dasharray="4 4"
+    />
+
+    <path
+        d="M112 1L119 4L112 7"
+        stroke="#"
+        stroke-width="2"
+        fill="none"
+    />
+</svg>
